@@ -10,3 +10,4 @@
 - 2026-12-09 介面名稱就是「Post 2 Note」，不加「存到」前綴（Owner 指示）。
 - 2026-12-09 README 只放分享選單截圖，不放儲存視窗截圖（視窗自動關閉不易截，且不為截圖改功能）。
 - 2026-12-09 已建公開 Repo Ngqid/post-2-note 並 Push（Owner 同意）。尚未打 Release zip、未上架商店。
+- 2026-12-09 已發布 GitHub Release v2.5（zip 僅含擴充功能檔與文件）。
