@@ -11,6 +11,8 @@ A Chrome extension (Manifest V3) that saves the Threads post you are viewing —
 3. Click **Load unpacked** and select the unzipped folder.
 
 ## Use
+![Share menu](docs/share-menu.png)
+
 On a Threads post page, click the toolbar icon, or use the added item in the post's share menu. In the small window click **Save** once; it shows progress and closes itself. Change the target folder from the extension's options page.
 
 ## Note format
@@ -37,6 +39,8 @@ GPL-3.0 — see `LICENSE`.
 **非官方**的 Chrome 擴充功能：把你正在看的 Threads 貼文（含續文、圖片、影片）存成 Markdown 筆記，寫進你選的本機資料夾（例如 Obsidian 筆記庫）。無第三方套件、無建置步驟，資料不離開你的電腦（見 [PRIVACY.md](PRIVACY.md)）。
 
 **安裝：** 下載並解壓縮 → 開 `chrome://extensions` → 開啟「開發人員模式」→「載入未封裝項目」→ 選該資料夾。
+
+![分享選單](docs/share-menu.png)
 
 **使用：** 在貼文頁按工具列圖示，或用分享選單新增的項目；小視窗按一次「儲存」，顯示進度後自動關閉。可在選項頁更換資料夾。
 
