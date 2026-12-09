@@ -8,3 +8,4 @@
 - 2026-12-09 介面文字改為「存到 Post2Note」；manifest 說明改為含 Obsidian 與常見 Markdown 軟體；筆記內 threads-flow 分隔標記不動以相容既有筆記。
 - 2026-12-09 名稱改為「Post 2 Note」（取代 Post2Note，Owner 指示）。
 - 2026-12-09 介面名稱就是「Post 2 Note」，不加「存到」前綴（Owner 指示）。
+- 2026-12-09 README 只放分享選單截圖，不放儲存視窗截圖（視窗自動關閉不易截，且不為截圖改功能）。
