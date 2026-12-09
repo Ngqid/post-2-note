@@ -1,0 +1,13 @@
+【A 深色（建議）】
+Design a single app icon for a Chrome extension called "Save to Threads Flow". It saves a social media thread into a personal notes app.
+
+Visual language: the clean monochrome look of the Threads social app. Black rounded-square background (#101010), a white glyph, nothing else.
+
+Glyph: ONE continuous line of uniform medium-thin stroke with round caps, drawn as a single looping thread that curls once and ends in a small downward arrow tip, suggesting "a thread being saved". Do NOT copy or imitate the official Threads "@" logo or any existing brand logo; the shape must be an original loop.
+
+Style: flat, minimal, no gradients, no shadows, no text, no letters, no extra decoration. Generous padding, glyph centered, optical balance. Must stay recognizable at 16x16 pixels.
+
+Format: square 1:1, iOS-style rounded square, export PNG 512x512.
+
+【B 淺色】
+Same concept and constraints as above, but with an off-white rounded-square background (#F5F5F5) and a black (#101010) glyph. One continuous looping thread line ending in a small downward arrow tip. Original shape, not the Threads logo. Flat, no gradients, no shadows, no text. Readable at 16x16. PNG 512x512.
